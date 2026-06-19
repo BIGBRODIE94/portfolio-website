@@ -37,7 +37,7 @@ const Introduction = () => {
           <div className="profile-image-container">
             <div className="profile-ring"></div>
             <div className="profile-image">
-              <img src="/profile.jpg?v=1" alt="Affan Chowdhury" onError={(e) => { e.target.src = '/profile-placeholder.svg' }} />
+              <img src="/profile.jpg?v=2" alt="Affan Chowdhury" onError={(e) => { e.target.src = '/profile-placeholder.svg' }} />
             </div>
           </div>
           
