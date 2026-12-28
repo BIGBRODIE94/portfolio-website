@@ -240,7 +240,7 @@ const Terminal = ({ fullScreen = false, onNavigate }) => {
       setTimeout(() => onNavigate && onNavigate('resume'), 500)
     } else if (command === 'whoami') {
       term.writeln('\x1b[1;36mAffan Chowdhury\x1b[0m')
-      term.writeln('\x1b[33mRole:\x1b[0m Senior Cloud Engineer / Solutions Architect')
+      term.writeln('\x1b[33mRole:\x1b[0m Sr. Cloud Architect – IAM Cloud')
       term.writeln('\x1b[33mSpecialties:\x1b[0m AWS, DevOps, Infrastructure as Code, Kubernetes')
       term.writeln('\x1b[33mCertifications:\x1b[0m AWS Certified Solutions Architect, AWS Certified DevOps Engineer')
       term.writeln('\x1b[1;35mStatus:\x1b[0m Ready to architect your cloud infrastructure!')

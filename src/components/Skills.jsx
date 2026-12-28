@@ -61,7 +61,7 @@ const Skills = () => {
       skills: [
         { name: 'Python & Bash', level: 92, description: 'Automation scripts, Lambda functions, Azure SDK automation, system administration, PySpark, TensorFlow' },
         { name: 'JavaScript & TypeScript', level: 88, description: 'ReactJS, AngularJS, Node.js, Vue, Webpack, serverless functions' },
-        { name: 'Systems Languages', level: 80, description: 'C, C#, C++, Java, Go, Golang, .NET, Spring' },
+        { name: 'Systems Languages', level: 80, description: 'C, C#, C++, Java, Go, Golang, .NET, Spring, Swift, UIKit, SwiftUI' },
         { name: 'Data & Query Languages', level: 85, description: 'SQL, OracleSQL, KQL (Kusto), GraphQL, YAML, JSON' }
       ]
     },
@@ -72,7 +72,7 @@ const Skills = () => {
         { name: 'Data Processing', level: 88, description: 'Databricks, Glue ETL, Athena, EMR, Kinesis, Kafka, Apache Spark, Flink' },
         { name: 'Databases', level: 85, description: 'PostgreSQL, MySQL, RDS, Aurora, DynamoDB, MongoDB, Redis, Cosmos DB, ClickHouse' },
         { name: 'Data Storage', level: 90, description: 'S3, EBS, EFS, Data Lake, Hadoop, Delta Lake, FSx for Lustre' },
-        { name: 'AI & ML', level: 78, description: 'AWS Bedrock, SageMaker, LLM pipelines, TensorFlow, Anaconda, AI Pipelines' }
+        { name: 'AI & ML', level: 78, description: 'AWS Bedrock, SageMaker, LLM pipelines, TensorFlow, Anaconda, AI Pipelines, Artificial Intelligence (AI), Machine Learning (ML)' }
       ]
     },
     tools: {

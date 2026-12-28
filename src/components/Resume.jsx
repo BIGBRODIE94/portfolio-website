@@ -37,10 +37,24 @@ const Resume = () => {
 
           <div className="experience-item">
             <div className="exp-header">
-              <h3>Sr. Cloud Engineer – DevEx</h3>
-              <span className="date">Dec 2025 - Present</span>
+              <h3>Sr. Cloud Architect – IAM Cloud</h3>
+              <span className="date">Jun 2026 - Present</span>
             </div>
-            <h4>PricewaterhouseCoopers (PwC)</h4>
+            <h4>TD – Contract</h4>
+            <ul className="exp-list">
+              <li>Provisioned and managed Azure AI Foundry infrastructure using Terraform, configuring Private DNS A-records, managed Redis, and Blob Storage networking with RBAC role assignments in an enterprise EDP CI/CD pipeline</li>
+              <li>Debugged and resolved Terraform CI/CD pipeline failures on GitHub Actions, including invalid variables injection, notification script runtime errors, and artifact naming convention violations in multi-environment Azure cloud deployments</li>
+              <li>Developed and deployed Python-based A2A (Agent to Agent) microservices on Azure App Service using Gunicorn, integrating Azure AI Foundry Agent Service with REST endpoints and OAuth2/AAD authentication</li>
+              <li>Authored technical documentation covering Azure AI Foundry Agent Service architecture, including hosted agent sessions, Redis session persistence, scaling/quota limits, and chargeback models</li>
+            </ul>
+          </div>
+
+          <div className="experience-item">
+            <div className="exp-header">
+              <h3>Sr. Cloud Engineer – DevEx</h3>
+              <span className="date">Dec 2025 - Sep 2026</span>
+            </div>
+            <h4>PwC – Contract</h4>
             <ul className="exp-list">
               <li>Architected end-to-end Azure Cloud Migration Automation Platform using Python, Temporal, and Azure SDK — automating migrations across 500+ subscriptions and 57,000+ cloud resources, reducing per-subscription migration time from 3 days to under 10 seconds</li>
               <li>Engineered Policy Compliance & Exemption Engine applying 184+ resource-level exemptions per migration cycle via Azure REST APIs, integrating with ServiceNow ITSM for automated RITM ticket creation</li>
@@ -55,7 +69,7 @@ const Resume = () => {
               <h3>Synthetic Data Engineer</h3>
               <span className="date">Dec 2025 - Feb 2026</span>
             </div>
-            <h4>Sepal AI</h4>
+            <h4>Sepal AI – Contract – PT</h4>
             <ul className="exp-list">
               <li>Architected observability evaluation infrastructure (ClickHouse, Grafana, Docker-in-Docker) with 3-tier grading system processing 200+ problem definitions across 27 real-world incidents; automated TAIGA/Jinja2/MCP workflow testing 7 incident types (network latency, JVM OOM, CPU saturation, cascading failures) with 100% deterministic accuracy and semantic similarity validation</li>
               <li>Implemented intelligent grading system with 3-tier criterion validation (deterministic matching at 100% accuracy, semantic similarity with 0.7 threshold, temporal tolerance of ±60 seconds) processing timestamp, component IDs, and root cause descriptions across 20+ problem definitions</li>
@@ -93,7 +107,7 @@ const Resume = () => {
               <li>Deployed self-healing infrastructure using AWS CloudFormation and CI/CD pipelines, decreasing MTTR by 30% and saving over 200 hours monthly</li>
               <li>Restructured Python-driven automation framework with AWS CDK, saving 200 developer-hours monthly and accelerating incident resolution by 30%</li>
               <li>Integrated CloudWatch Insights and Event Bridge for anomaly detection, improving system uptime to 99.95% and cutting incident investigation by 45%</li>
-              <li>Developed secure batch data pipelines (S3, Glue ETL, Databricks Delta Lake) scaling to 5 TB daily, reducing ETL runtime by 45%</li>
+              <li>Optimized and scaled AWS Glue and Databricks Delta Lake pipelines with Spark tuning, S3 partitioning, Delta compaction, and Glue auto-scaling, cutting ETL runtime by 45% and raising analytics throughput by 60%</li>
               <li>Automated Terraform-driven GCP deployment pipelines with Jenkins and GitLab CI, reducing deployment durations by 55%</li>
             </ul>
           </div>
@@ -108,7 +122,7 @@ const Resume = () => {
               <li>Engineered CloudFormation, Service Catalog, and Control Tower IaC blueprints for multi-account AWS provisioning, reducing environment setup time by 40% and manual configuration errors by 70% across 500+ accounts</li>
               <li>Established migration of 150+ GCP workloads to AWS with Terraform and CloudFormation, architecting VPCs, IAM policies, and CI/CD pipelines, increasing application performance by 30%, reducing cloud spend by 20%, and enhancing resource utilization by 25%</li>
               <li>Deployed blue/green CI/CD pipelines using AWS tools; slashed deployment errors by 45% by integrating tooling with GitHub Actions and Parameter Store; boosted release frequency by 50%</li>
-              <li>Upgraded secure batch data pipelines integrating AWS S3, Glue ETL, and Databricks Delta Lake implementing end-to-end encryption, scaling to process 5 TB daily, reducing ETL runtime by 45%, and boosting analytics throughput by 60%</li>
+              <li>Built and provisioned batch ETL pipelines with Terraform and CloudFormation using AWS Glue, Glue Data Catalog, Amazon S3, and Databricks Delta Lake, processing 5 TB of data daily</li>
             </ul>
           </div>
 
@@ -211,7 +225,7 @@ const Resume = () => {
             <div className="skill-row">
               <span className="skill-label">Languages:</span>
               <div className="skill-bars">
-                <div className="skill-bar lang-bar">Python, Bash, JavaScript, TypeScript, C, C#, C++, Java, Go</div>
+                <div className="skill-bar lang-bar">Python, Bash, JavaScript, TypeScript, Swift, C, C#, C++, Java, Go</div>
               </div>
             </div>
             <div className="skill-row">
@@ -229,7 +243,7 @@ const Resume = () => {
             <div className="skill-row">
               <span className="skill-label">Data & AI:</span>
               <div className="skill-bars">
-                <div className="skill-bar lang-bar">Databricks, Glue ETL, Kafka, Spark, Bedrock, SageMaker, ClickHouse</div>
+                <div className="skill-bar lang-bar">Databricks, Glue ETL, Kafka, Spark, Bedrock, SageMaker, ClickHouse, Artificial Intelligence (AI), Machine Learning (ML)</div>
               </div>
             </div>
           </div>

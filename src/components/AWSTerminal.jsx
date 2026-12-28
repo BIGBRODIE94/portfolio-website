@@ -211,8 +211,8 @@ const AWSTerminal = ({ fullScreen = false, onNavigate }) => {
       term.writeln('\x1b[1;32m🔄 Switching to Portfolio...\x1b[0m')
       setTimeout(() => onNavigate && onNavigate('intro'), 500)
     } else if (command === 'whoami') {
-      term.writeln('\x1b[1;36mAffan Chowdhury (AWS Cloud Engineer)\x1b[0m')
-      term.writeln('\x1b[33mRole:\x1b[0m Senior Cloud Engineer / Solutions Architect')
+      term.writeln('\x1b[1;36mAffan Chowdhury (Sr. Cloud Architect – IAM Cloud)\x1b[0m')
+      term.writeln('\x1b[33mRole:\x1b[0m Sr. Cloud Architect – IAM Cloud')
       term.writeln('\x1b[33mSpecialties:\x1b[0m AWS, DevOps, Infrastructure as Code, Kubernetes')
       term.writeln('\x1b[33mCertifications:\x1b[0m AWS Certified Solutions Architect, AWS Certified DevOps Engineer')
       term.writeln('\x1b[33mExperience:\x1b[0m 5+ years in cloud infrastructure and automation')
