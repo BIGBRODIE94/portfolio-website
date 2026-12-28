@@ -6,7 +6,7 @@ import { VscAzure } from 'react-icons/vsc'
 
 const Introduction = () => {
   const [text, setText] = useState('')
-  const fullText = 'Sr. Cloud Engineer – DevEx'
+  const fullText = 'Sr. Cloud Architect – IAM Cloud'
   const [showCursor, setShowCursor] = useState(true)
 
   useEffect(() => {
@@ -77,7 +77,7 @@ const Introduction = () => {
                 <span className={`cursor ${showCursor ? 'visible' : ''}`}>|</span>
               </h2>
             </div>
-            <p className="location-info">Greater Philadelphia Area</p>
+            <p className="location-info">Cherry Hill, NJ</p>
           </div>
 
           <div className="intro-description">
@@ -86,18 +86,18 @@ const Introduction = () => {
             </p>
             <div className="about-content">
               <p>
-                Sr. Cloud Engineer at PwC, specializing in AWS and Azure cloud migration automation,
-                developer experience platforms, and enterprise-grade governance frameworks. Expert in 
-                building scalable, secure, and cost-effective multi-cloud solutions.
+                Sr. Cloud Architect – IAM Cloud at TD, specializing in Azure AI Foundry infrastructure,
+                Terraform, and enterprise CI/CD. Expert in building scalable, secure, and cost-effective
+                multi-cloud solutions.
               </p>
               <p>
-                Currently automating Azure subscription migrations across 500+ subscriptions and 57,000+ 
-                cloud resources using Temporal orchestration, Python, and Azure SDK — reducing migration 
-                time from 3 days to under 10 seconds per subscription.
+                Currently provisioning Azure AI Foundry infrastructure with Terraform, including Private DNS,
+                managed Redis, Blob Storage networking, and RBAC, and deploying Python A2A microservices
+                on Azure App Service with OAuth2/AAD authentication.
               </p>
               <p>
-                Previously at AWS, Amazon Web Services, and multiple enterprise clients including 
-                Bank of America and Bell Flight, with deep expertise across the full cloud stack.
+                Previously at PwC, AWS, and enterprise clients including Bank of America and Bell Flight,
+                with deep expertise across the full cloud stack.
               </p>
             </div>
 
@@ -133,7 +133,7 @@ const Introduction = () => {
                 <h4>💻 Programming</h4>
                 <ul>
                   <li>Python, Bash, JavaScript, TypeScript</li>
-                  <li>C, C#, C++, Java, Go</li>
+                  <li>C, C#, C++, Java, Go, Swift</li>
                   <li>ReactJS, AngularJS, Node.js</li>
                 </ul>
               </div>

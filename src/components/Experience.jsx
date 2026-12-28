@@ -4,11 +4,26 @@ import './Experience.css';
 const Experience = () => {
   const experiences = [
     {
+      title: "Sr. Cloud Architect – IAM Cloud",
+      company: "TD – Contract",
+      period: "Jun 2026 - Present",
+      location: "Contract",
+      description: "Provisioning Azure AI Foundry infrastructure with Terraform, supporting enterprise CI/CD, and deploying Python A2A microservices on Azure App Service.",
+      achievements: [
+        "Provisioned and managed Azure AI Foundry Infrastructure using Terraform (IaC), configuring Private DNS A-records, managed Redis, and Blob Storage networking with RBAC role assignments in an enterprise EDP CI/CD pipeline",
+        "Debugged and resolved Terraform CI/CD pipeline failures on GitHub Actions including invalid variables injection, notification script runtime errors, artifact naming convention violations in a multi-environment Azure Cloud Deployments",
+        "Developed and deployed Python-based A2A (Agent to Agent) microservices on Azure App Service using Gunicorn, integrating Azure AI Foundry Agent Service with REST Endpoints, OAuth2/AAD Authentication",
+        "Authored technical documentation and knowledge artifacts covering Azure AI Foundry Agent Service Architecture, including hosted agent sessions, Redis Session Persistence, Scaling/Quota limits and chargeback models"
+      ],
+      technologies: ["Azure", "Terraform", "Azure AI Foundry", "Redis", "Blob Storage", "RBAC", "GitHub Actions", "Python", "Azure App Service", "Gunicorn", "OAuth2", "AAD"],
+      impact: "Stood up Azure AI Foundry infrastructure and A2A agent services for enterprise IAM cloud workloads"
+    },
+    {
       title: "Sr. Cloud Engineer – DevEx",
-      company: "PricewaterhouseCoopers (PwC)",
-      period: "Dec 2025 - Present",
-      location: "Hybrid",
-      description: "Leading Azure cloud migration automation, policy compliance engineering, and developer experience platform integration for enterprise clients.",
+      company: "PwC – Contract",
+      period: "Dec 2025 - Sep 2026",
+      location: "Contract",
+      description: "Led Azure cloud migration automation, policy compliance engineering, and developer experience platform integration for enterprise clients.",
       achievements: [
         "Architected and developed an end-to-end Azure Cloud Migration Automation Platform using Python, Temporal Workflow Orchestration, and Azure SDK, automating subscription migrations from legacy NGC to CloudCore across 500+ subscriptions and 57,000+ cloud resources, reducing per-subscription migration time from 3 days to under 10 seconds — a 99.9% reduction in manual effort",
         "Engineered a Policy Compliance & Exemption Engine that programmatically detects Audit-to-Deny policy shifts, auto-generates ARM-compliant Azure Policy Exemptions, and applies 184+ resource-level exemptions per migration cycle via Azure REST APIs, integrating with ServiceNow ITSM for automated RITM ticket creation and ensuring zero compliance gaps during migration",
@@ -21,9 +36,9 @@ const Experience = () => {
     },
     {
       title: "Synthetic Data Engineer",
-      company: "Sepal AI",
+      company: "Sepal AI – Contract – PT",
       period: "Dec 2025 - Feb 2026",
-      location: "Remote",
+      location: "Contract – PT",
       description: "Architected observability evaluation infrastructure and AIOps datasets for AI-driven incident response testing and root cause analysis.",
       achievements: [
         "Architected observability evaluation infrastructure (ClickHouse, Grafana, Docker-in-Docker) with 3-tier grading system processing 200+ problem definitions across 27 real-world incidents; automated TAIGA/Jinja2/MCP workflow testing 7 incident types (network latency, JVM OOM, CPU saturation, cascading failures) with 100% deterministic accuracy and semantic similarity validation",
@@ -64,7 +79,7 @@ const Experience = () => {
         "Deployed self-healing infrastructure using AWS CloudFormation and CI/CD pipelines to remediate errors, decreasing mean time to repair (MTTR) by 30% and saving over 200 hours monthly",
         "Restructured a Python-driven internal automation framework with AWS CDK, CloudFormation, and CI/CD integration to auto diagnose and remediate production infrastructure, saving 200 developer-hours monthly and accelerating incident resolution by 30%",
         "Integrated AWS CloudWatch Insights and Event Bridge to detect anomalies via custom metrics and alerts, reducing mean time to recovery (MTTR) by 35%, improving system uptime to 99.95%, and cutting incident investigation by 45%",
-        "Developed secure batch data pipelines integrating AWS S3, Glue ETL, and Databricks Delta Lake — implementing end-to-end encryption, scaling to process 5 TB daily, reducing ETL runtime by 45%, and boosting analytics throughput by 60%",
+        "Optimized and scaled AWS Glue and Databricks Delta Lake pipelines with Spark tuning, S3 partitioning, Delta compaction, and Glue auto-scaling, cutting ETL runtime by 45% and raising analytics throughput by 60%. Secured them with KMS, least-privilege IAM, VPC endpoints, and CloudTrail, and deployed them through Terraform and GitHub Actions CI/CD",
         "Automated Terraform-driven GCP deployment pipelines using custom Terraform modules, integrated with Jenkins and GitLab CI to automate infrastructure provisioning and application delivery, reducing deployment durations by 55%, cutting configuration errors by 45%"
       ],
       technologies: ["AWS", "CloudFormation", "CDK", "CloudWatch", "Event Bridge", "S3", "Glue ETL", "Databricks", "Terraform", "GCP", "Jenkins", "GitLab CI", "Python"],
@@ -80,7 +95,7 @@ const Experience = () => {
         "Engineered CloudFormation, Service Catalog, and Control Tower IaC blueprints for multi-account AWS provisioning, reducing environment setup time by 40% and manual configuration errors by 70% across 500+ accounts",
         "Established migration of 150+ GCP workloads to AWS with Terraform and CloudFormation, architecting VPCs, IAM policies, and CI/CD pipelines, increasing application performance by 30%, reducing cloud spend by 20%, and enhancing resource utilization by 25%",
         "Deployed blue/green CI/CD pipelines using AWS tools; slashed deployment errors by 45% by integrating tooling with GitHub Actions and Parameter Store; boosted release frequency by 50%",
-        "Upgraded secure batch data pipelines integrating AWS S3, Glue ETL, and Databricks Delta Lake implementing end-to-end encryption, scaling to process 5 TB daily, reducing ETL runtime by 45%, and boosting analytics throughput by 60%"
+        "Built and provisioned batch ETL pipelines with Terraform and CloudFormation using AWS Glue, Glue Data Catalog, Amazon S3, and Databricks Delta Lake, processing 5 TB of data daily. Secured them with KMS encryption, TLS, and least-privilege IAM, and orchestrated them with Step Functions, EventBridge, and CloudWatch alarms"
       ],
       technologies: ["AWS", "CloudFormation", "Service Catalog", "Control Tower", "Terraform", "VPC", "IAM", "CI/CD", "GitHub Actions", "S3", "Glue ETL", "Databricks", "GCP"],
       impact: "Reduced environment setup time by 40%, decreased cloud spend by 20%, and boosted release frequency by 50%"
